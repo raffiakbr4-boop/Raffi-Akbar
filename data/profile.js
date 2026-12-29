@@ -2,18 +2,9 @@
  * ============================================================
  * DATA PROFIL PERSONAL — RAFFI AKBAR SULEMAN
  * ============================================================
- * File ini adalah satu-satunya tempat untuk mengubah informasi
- * pribadi yang tampil di halaman utama (index.html).
- *
- * Cara edit di GitHub:
- * 1. Buka file ini di repositori GitHub kamu
- * 2. Klik ikon pensil (Edit this file)
- * 3. Ubah teks di dalam tanda kutip "..."
- * 4. Klik "Commit changes" — GitHub Pages akan otomatis update!
- *
- * Catatan: Karena halaman LinkedIn bersifat privat untuk scraping
- * otomatis, bagian bertanda [Isi di sini] bisa langsung kamu
- * sesuaikan dengan data asli dari profil LinkedIn kamu.
+ * Seluruh data di bawah disusun dari profil LinkedIn resmi
+ * (Profile_(1).pdf). Kamu tetap bisa mengubah isinya kapan saja
+ * langsung lewat GitHub (ikon pensil / Edit this file).
  */
 
 window.PROFILE_DATA = {
@@ -21,29 +12,30 @@ window.PROFILE_DATA = {
   name: "Raffi Akbar Suleman",
   shortName: "Raffi.",
   initials: "RAS",
-  role: "Manajemen, Bisnis & Analitika Data", // Ubah sesuai headline LinkedIn kamu
-  location: "Indonesia",                      // Contoh: "Jakarta, Indonesia" atau "Bandung, Indonesia"
-  tagline: "Catatan tenang seputar bisnis, strategi, dan cara data membantu kita mengambil keputusan yang lebih jernih.",
+  role: "Undergraduate Student of Business Management and Finance | Project & Team Management | Communication | Leadership",
+  location: "Tanjung Priok, Jakarta, Indonesia",
+  tagline: "Berpengalaman dalam manajemen proyek dan aktif terlibat dalam berbagai kegiatan untuk mengasah pengetahuan, kepemimpinan, serta memberikan dampak positif bagi lingkungan sekitar.",
   aboutParagraphs: [
-    "Halo, saya Raffi Akbar Suleman. Situs ini saya buat sebagai ruang sederhana untuk merangkum perjalanan profesional, minat di bidang manajemen dan bisnis, serta catatan belajar dari berbagai topik yang saya pelajari.",
-    "Fokus saya ada pada persimpangan antara pemahaman manusia (perilaku konsumen & perubahan organisasi), ketajaman strategi bisnis, dan pendekatan berbasis data. Semuanya saya dokumentasikan di sini agar mudah diperbarui seiring waktu."
+    "Halo, saya Raffi Akbar Suleman — mahasiswa S1 Business Management and Finance di MNC University yang berdomisili di Tanjung Priok, Jakarta, Indonesia.",
+    "Berpengalaman dalam manajemen proyek (Project Management), saya senang mempelajari hal-hal baru dan berpartisipasi aktif dalam berbagai kegiatan untuk terus mengasah pengetahuan serta keterampilan. Minat utama saya mencakup project management, pengembangan sumber daya manusia (human resource development), pendidikan, social media talent, pemasaran (marketing), serta berkontribusi melalui organisasi agar dapat membawa dampak nyata bagi masyarakat.",
+    "Website ini juga menjadi ruang sederhana untuk merangkum catatan belajar saya pada 8 mata kuliah dan topik utama manajemen, bisnis, serta analitika data."
   ],
 
-  // Tautan Sosial & Kontak (ubah '#' atau placeholder dengan link asli kamu)
+  // Tautan Sosial & Kontak
   links: {
     linkedin: "https://www.linkedin.com/in/raffi-akbar-suleman/",
     github: "https://github.com/raffiakbr4-boop",
     email: "mailto:raffiakbr4@gmail.com",
     emailDisplay: "raffiakbr4@gmail.com",
-    cvUrl: ""                                      // Opsional: isi URL PDF CV jika ada
+    cvUrl: ""
   },
 
-  // Highlight singkat di halaman beranda (maks. 3 item agar tetap tenang & ringkas)
+  // Highlight singkat di halaman beranda
   highlights: [
     {
-      label: "Fokus Studi",
-      value: "Manajemen & Analitika",
-      note: "Strategi, Keuangan, Data & Operasi"
+      label: "Pendidikan Saat Ini",
+      value: "MNC University",
+      note: "Business Management & Finance"
     },
     {
       label: "Subjek Belajar",
@@ -51,72 +43,71 @@ window.PROFILE_DATA = {
       note: "Terstruktur di halaman Learning"
     },
     {
-      label: "Format Situs",
-      value: "GitHub Pages",
-      note: "Mudah diubah lewat folder data/"
+      label: "Domisili",
+      value: "Jakarta, Indonesia",
+      note: "Tanjung Priok"
     }
   ],
 
-  // Pengalaman Kerja / Organisasi (salin langsung dari LinkedIn kamu)
+  // Pengalaman Kerja / Organisasi
   experience: [
     {
-      period: "Tahun – Sekarang",
-      role: "Posisi / Peran Saat Ini",
-      organization: "Nama Perusahaan atau Organisasi",
-      location: "Kota, Indonesia",
-      description: "Tuliskan ringkasan singkat tanggung jawab, proyek utama, atau kontribusi kamu di posisi ini. Edit langsung melalui file data/profile.js."
-    },
-    {
-      period: "Tahun – Tahun",
-      role: "Pengalaman Sebelumnya / Organisasi",
-      organization: "Nama Instansi / Komunitas",
-      location: "Kota, Indonesia",
-      description: "Tambahkan pengalaman magang, organisasi kampus, proyek freelance, atau pencapaian yang relevan."
+      period: "Oktober 2023 – Januari 2025 · 1 tahun 4 bulan",
+      role: "Instruction Section (Bagian Pengajaran)",
+      organization: "Madrasatun Muallimien al-Islamiyah (ISMI)",
+      location: "Tangerang, Banten, Indonesia",
+      description: "Menangani kegiatan akademik dan pembinaan intelektual santri, mencakup seluruh aktivitas belajar formal maupun non-formal (intra-kurikuler). Bertanggung jawab mengatur pelajaran di kelas, mengawasi jalannya proses belajar mengajar, menjaga disiplin masuk kelas, serta melaksanakan supervisi pembelajaran dan pengecekan persiapan mengajar agar kualitas pelajaran tetap terjaga."
     }
   ],
 
-  // Riwayat Pendidikan (salin langsung dari LinkedIn kamu)
+  // Riwayat Pendidikan
   education: [
     {
-      period: "Tahun – Tahun",
-      degree: "Program Studi / Gelar",
-      institution: "Nama Universitas / Institusi",
-      focus: "Konsentrasi Manajemen, Bisnis, atau bidang terkait."
+      period: "Oktober 2025 – Sekarang",
+      degree: "Bachelor of Business Administration — Business Administration and Management, General",
+      institution: "MNC University",
+      focus: "Undergraduate Student of Business Management and Finance."
+    },
+    {
+      period: "Mei 2022 – Maret 2025",
+      degree: "Social Sciences Major (IPS)",
+      institution: "SMAS Daar El Qolam",
+      focus: "Jurusan Ilmu Pengetahuan Sosial (IPS)."
     }
   ],
 
-  // Keahlian & Minat (kelompok sederhana tanpa berlebihan)
+  // Keahlian & Minat (dari Top Skills & Summary LinkedIn)
   skills: [
     {
-      group: "Bisnis & Strategi",
+      group: "Kepemimpinan & Kolaborasi",
       items: [
-        "Perilaku Konsumen",
-        "Perencanaan Strategik",
-        "Analisis Keuangan",
-        "Manajemen Perubahan"
+        "Project & Team Management",
+        "Leadership",
+        "Teamwork & Collaboration",
+        "Komunikasi & Koordinasi"
       ]
     },
     {
-      group: "Data & Teknologi",
+      group: "Bahasa & Karakter Kerja",
       items: [
-        "Statistik Bisnis",
-        "Analitika Data",
-        "Visualisasi Data",
-        "AI untuk Bisnis",
-        "Sistem Informasi Manajemen"
+        "Bahasa Indonesia",
+        "Bahasa Inggris",
+        "Bahasa Arab",
+        "Problem Solving",
+        "Disiplin & Rapi"
       ]
     },
     {
-      group: "Operasional & Tools",
+      group: "Minat & Fokus Bidang",
       items: [
-        "Manajemen Rantai Pasok",
-        "Microsoft Excel",
-        "SQL / Python (Dasar)",
-        "Dashboard Reporting"
+        "Business Management & Finance",
+        "Human Resource Development",
+        "Education",
+        "Marketing & Social Media Talent"
       ]
     }
   ],
 
   // Catatan footer
-  footerNote: "Dibuat dengan tenang menggunakan HTML, CSS, dan JavaScript statis — siap dikelola lewat GitHub."
+  footerNote: "Dibuat dengan tenang menggunakan HTML, CSS, dan JavaScript statis — dikelola lewat GitHub."
 };
