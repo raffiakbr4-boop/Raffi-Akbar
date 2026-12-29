@@ -57,9 +57,9 @@ Semua variabel warna ada di bagian atas [`css/style.css`](css/style.css) di dala
    git add .
    git commit -m "Initial personal website"
    git branch -M main
-   git remote add origin https://github.com/raffiakbr4-boop/raffiakbr4-boop.github.io.git
+   git remote add origin https://github.com/raffiakbr4-boop/Raffi-Akbar.git
    git push -u origin main
    ```
 3. Di GitHub, buka **Settings → Pages**.
 4. Pada bagian **Source**, pilih **Deploy from a branch**, lalu pilih branch `main` dan folder `/ (root)`, kemudian klik **Save**.
-5. Tunggu 1–2 menit, dan website kamu langsung aktif secara gratis di `https://raffiakbr4-boop.github.io/`!
+5. Tunggu 1–2 menit, dan website kamu langsung aktif secara gratis di `https://raffiakbr4-boop.github.io/Raffi-Akbar/`!
