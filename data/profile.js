@@ -32,7 +32,7 @@ window.PROFILE_DATA = {
   // Tautan Sosial & Kontak (ubah '#' atau placeholder dengan link asli kamu)
   links: {
     linkedin: "https://www.linkedin.com/in/raffi-akbar-suleman/",
-    github: "https://github.com/Raffi",
+    github: "https://github.com/raffiakbr4-boop",
     email: "mailto:raffiakbr4@gmail.com",
     emailDisplay: "raffiakbr4@gmail.com",
     cvUrl: ""                                      // Opsional: isi URL PDF CV jika ada
