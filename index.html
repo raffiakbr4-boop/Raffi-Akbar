@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raffi Akbar Suleman — Personal Website</title>
+  <meta name="description" content="Personal website dan catatan belajar Raffi Akbar Suleman seputar manajemen, strategi bisnis, keuangan, analitika data, AI, sistem informasi, dan rantai pasok." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Beranda Raffi Akbar Suleman">
+        <span class="brand-mark" data-brand-mark>R</span>
+        <span data-brand-name>Raffi.</span>
+      </a>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-link active">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="learning.html" class="nav-link">Learning Subject</a>
+        <a href="#perjalanan" class="nav-link">Perjalanan</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow">Ruang Personal &amp; Catatan Belajar</span>
+            <h1 class="hero-title" id="hero-name">Raffi Akbar Suleman</h1>
+            <p class="hero-role" id="hero-role">Manajemen, Bisnis &amp; Analitika Data</p>
+            <p class="hero-tagline" id="hero-tagline">
+              Catatan tenang seputar bisnis, strategi, dan cara data membantu kita mengambil keputusan yang lebih jernih.
+            </p>
+            <div class="hero-actions">
+              <a href="learning.html" class="btn btn-primary" id="cta-learning">Jelajahi Learning Subject →</a>
+              <a href="https://www.linkedin.com/in/raffi-akbar-suleman/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="hero-linkedin">
+                LinkedIn ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-frame">
+              <img src="assets/editorial-desk.jpg" alt="Buku catatan merah maroon dan pena hitam di atas meja arang minimal" />
+            </div>
+            <div class="hero-caption">
+              <span>PERSONAL ARCHIVE</span>
+              <span id="hero-location">Indonesia</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="highlights-row reveal" id="highlights-row"></div>
+      </div>
+    </section>
+
+    <!-- Tentang Section -->
+    <section class="section reveal" id="tentang">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">01 · Tentang</span>
+            <h2 class="section-title">Profil Singkat</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-meta" id="about-meta"></div>
+          <div class="about-copy" id="about-copy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learning Subject Preview Section -->
+    <section class="section reveal" id="learning-preview">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">02 · Learning Subject</span>
+            <h2 class="section-title">Delapan Topik yang Dipelajari</h2>
+            <p class="section-subtitle">
+              Kumpulan ringkasan konsep, kerangka kerja, dan ruang catatan pribadi yang dapat langsung diperbarui lewat GitHub.
+            </p>
+          </div>
+          <a href="learning.html" class="text-link">Lihat halaman lengkap →</a>
+        </div>
+
+        <div class="subject-preview-grid" id="learning-preview-grid"></div>
+      </div>
+    </section>
+
+    <!-- Perjalanan (Pengalaman, Pendidikan & Keahlian) -->
+    <section class="section reveal" id="perjalanan">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">03 · Perjalanan</span>
+            <h2 class="section-title">Pengalaman &amp; Pendidikan</h2>
+            <p class="section-subtitle">
+              Sesuaikan isi bagian ini kapan saja melalui file <code>data/profile.js</code> agar selalu selaras dengan profil LinkedIn kamu.
+            </p>
+          </div>
+        </div>
+
+        <div class="resume-grid">
+          <div>
+            <h3 class="sub-heading">Pengalaman</h3>
+            <div class="timeline" id="experience-list"></div>
+          </div>
+
+          <div>
+            <h3 class="sub-heading">Pendidikan</h3>
+            <div class="timeline" id="education-list"></div>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section reveal" id="kontak">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <span class="eyebrow">04 · Terhubung</span>
+            <h2>Santai saja untuk berdiskusi.</h2>
+            <p>
+              Terbuka untuk bertukar pikiran seputar manajemen, strategi, analitika data, maupun kolaborasi proyek yang relevan.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="https://www.linkedin.com/in/raffi-akbar-suleman/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="contact-linkedin">
+              Kunjungi LinkedIn ↗
+            </a>
+            <a href="mailto:email.kamu@domain.com" class="btn btn-ghost" id="contact-email">
+              Kirim Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        © <span id="footer-year">2026</span> <span data-footer-name>Raffi Akbar Suleman</span>.
+        <span id="footer-note"></span>
+      </div>
+      <div class="footer-links">
+        <a href="learning.html">Learning Subject</a>
+        <a href="https://www.linkedin.com/in/raffi-akbar-suleman/" target="_blank" rel="noopener noreferrer" data-footer-linkedin>LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" data-footer-github>GitHub</a>
+        <a href="mailto:email.kamu@domain.com" data-footer-email>Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/profile.js"></script>
+  <script src="data/subjects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
